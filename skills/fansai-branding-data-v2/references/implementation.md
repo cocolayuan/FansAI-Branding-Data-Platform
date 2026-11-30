@@ -1,6 +1,6 @@
 # 工程、验证与发布
 
-参考工程：[FansAI Branding Data](https://github.com/cocolayuan/FansAI-Branding-V1)。以下路径以仓库根目录为起点；用于定位已验证组件，不要求其他工程复制同一打包方式。
+参考工程：[FansAI-Branding-Data-Platform](https://github.com/cocolayuan/FansAI-Branding-Data-Platform)。以下路径以仓库根目录为起点；用于定位已验证组件，不要求其他工程复制同一打包方式。
 
 本版核对日期为2026-11-16，工程记录见仓库 `docs/customers-redesign.md` 与 `docs/workbench-redesign.md`。后续任务需检查当前源码与资源清单；历史记录不证明未来版本仍保持相同行为。
 
