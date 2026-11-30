@@ -1,0 +1,209 @@
+{
+  "source": "https://github.com/cocolayuan/Data-platform-Mobile-FansAI-New-Branding/blob/651ddd3c64e67f1ca1d32a9acdcc87564e29d91a/app.html",
+  "pages": [
+    {
+      "page": "Growth",
+      "task": "先看回本，再看利润",
+      "rule": "两端保留 0% 和 200%。收入 $2,948.65 ÷ 成本 $2,415.67 = 122.06%，点亮的刻度越过弧顶。每投入 $1，可收回约 $1.22。",
+      "art": "弧上的发光刻度和游标一起定位回报率。卡片里的材质只负责背景，图表单位、回本点和时点都另排文字。",
+      "selector": ".gx-dial-wrap",
+      "colors": [
+        {
+          "selector": ".fh-title-text",
+          "role": "Growth 标题文字",
+          "colors": [
+            "#4BEAFF"
+          ],
+          "usage": "标题的冷青与旁边白色圆点分开着色。"
+        },
+        {
+          "selector": ".gx-stack > button",
+          "role": "收入份额 · 色块底色",
+          "colors": [
+            "#D1F1F9",
+            "#1CAEC1",
+            "#101E27"
+          ],
+          "usage": "从左至右为 Apple Ads、Organic、Meta。宽度对应金额份额。"
+        },
+        {
+          "selector": ".gx-diverge / .gx-zero",
+          "role": "渠道损益 · 正值 / 负值 / 零线",
+          "colors": [
+            "#88F5DF",
+            "#E38730",
+            "#BCCCD4"
+          ],
+          "usage": "Meta 的损失用橙色向左延伸，Organic 的正值向右。"
+        },
+        {
+          "selector": ".gx-filter-option.is-selected",
+          "role": "周期 · 已选底色 / 文字",
+          "colors": [
+            "#C5D5E3",
+            "#162B39"
+          ],
+          "usage": "未选项使用白底和 #627886 文字。"
+        },
+        {
+          "selector": ".gx-filter-apply",
+          "role": "提交筛选 · 底色 / 文字",
+          "colors": [
+            "#14241D",
+            "#94FFFB"
+          ],
+          "usage": "青色落在 Apply filters 的文字上。"
+        }
+      ]
+    },
+    {
+      "page": "Customer",
+      "task": "把回款放回对应口径",
+      "rule": "Project 视角使用签约额 ¥640,000 作分母。已收 ¥400,000 占 62.5%，待收 ¥240,000 占 37.5%。条宽和两端文字表达同一份金额。",
+      "art": "金属角色与金额同屏，拖动回款条可预览表情。金额与百分比独立排版，查看任意表情时都能回到真实读数。",
+      "selector": ".cs-collection-bar",
+      "colors": [
+        {
+          "selector": ".fh-title-text / .fh-title-dot",
+          "role": "Customer 标题文字 / 圆点",
+          "colors": [
+            "#07141A",
+            "#00BDD5"
+          ],
+          "usage": "浅色页头采用深色标题，亮青只落在圆点。"
+        },
+        {
+          "selector": ".cs-collection-bar",
+          "role": "回款条 · 已收 / 待收",
+          "colors": [
+            "#1AAFD1",
+            "#C7F2FA"
+          ],
+          "usage": "两段在 62.5% 处直接交界，依照比例改变分界位置。"
+        },
+        {
+          "selector": ".cs-dark · .cs-person-track · .cs-person-track i",
+          "role": "BD 排名 · 底色 / 轨道 / 有值填充",
+          "colors": [
+            "#000000",
+            "#24223C",
+            "#0C3CFB"
+          ],
+          "usage": "同组正金额都用电蓝，按金额 ÷ 组内最大金额绘制。¥0 只保留深靛紫轨道。轨道高 10px，圆角 12px。"
+        },
+        {
+          "selector": ".cs-stage-column",
+          "role": "阶段 · 线索 / 立项 / 签约 / 回款",
+          "colors": [
+            "#42DEEF",
+            "#7091FF",
+            "#A99CFF",
+            "#77EFD2"
+          ],
+          "usage": "每个阶段保留自己的颜色，选中阶段的点阵使用同色。"
+        },
+        {
+          "selector": ".cx-filter-periods button",
+          "role": "当前周期 · 底色 / 文字",
+          "colors": [
+            "#D3EFFD",
+            "#145777"
+          ],
+          "usage": "同面板的当前币种沿用这对颜色。"
+        }
+      ]
+    },
+    {
+      "page": "Decisions",
+      "task": "看队列，再读一张票券",
+      "rule": "Pending 06、CC’d to Me 03、Approved 12、Submitted by Me 04 并排。胶囊高度一致，数量写在胶囊里，当前队列以小点标出。",
+      "art": "四种表面与相同轮廓帮助定位队列。保留原件中的纹理、透光层次和数字，不用单个色号代表整枚胶囊。",
+      "selector": ".dc-scope-rail",
+      "colors": [
+        {
+          "selector": ".dc-deck",
+          "role": "卡片 / 列表阅读区",
+          "colors": [
+            "#000000",
+            "#FFFFFF"
+          ],
+          "usage": "黑色承托面配白色区域标题，上方保留浅色检索区。"
+        },
+        {
+          "selector": "button[data-type=\"initiation\"]",
+          "role": "项目立项 · 已选底色 / 文字",
+          "colors": [
+            "#9DDFFE",
+            "#162B39"
+          ],
+          "usage": "Project initiation 的选中底色为浅蓝。"
+        },
+        {
+          "selector": "button[data-type=\"supplier_contract\"]",
+          "role": "供应商合同 · 已选底色 / 文字",
+          "colors": [
+            "#93A2FF",
+            "#152444"
+          ],
+          "usage": "Invoice request 在本版也使用这组蓝紫与深字。"
+        },
+        {
+          "selector": ".dc-filter-scopes button[aria-pressed=\"true\"]",
+          "role": "选中范围 · 底色 / 文字 / 数字",
+          "colors": [
+            "#171C20",
+            "#FFFFFF",
+            "#82EEEF"
+          ],
+          "usage": "选中范围卡的数量单独使用青色。"
+        },
+        {
+          "selector": ".dc-filter-sheet / .cx-sheet-primary",
+          "role": "审批面板底色 / 主按钮底色 / 按钮字",
+          "colors": [
+            "#F3F7FA",
+            "#171C20",
+            "#FFFFFF"
+          ],
+          "usage": "Apply filters 的文字为白色。"
+        }
+      ]
+    },
+    {
+      "page": "Workbench",
+      "task": "先辨认业务区，再找入口",
+      "rule": "业务首区一行三枚，共六枚。图标与中英文字标成对出现。增长区八枚、内部项目三枚各自成组，末行沿用同样的列宽。",
+      "art": "入口的颜色、内部图形和高光来自原图。按源图比例裁出胶囊，弧边透出当前背景；双语字标独立排版，整格均可点击。",
+      "selector": ".wb-entry",
+      "colors": [
+        {
+          "selector": ".fh-title-text / .fh-title-dot",
+          "role": "Workbench 标题文字 / 圆点",
+          "colors": [
+            "#4BEAFF",
+            "#FFFFFF"
+          ],
+          "usage": "首屏标题与 Growth 呼应；业务入口继续使用各自的图像。"
+        },
+        {
+          "selector": ".wb-group h2",
+          "role": "下半页分组标题",
+          "colors": [
+            "#273542"
+          ],
+          "usage": "Product growth 与 Internal projects 都使用此深色文字。"
+        },
+        {
+          "selector": ".wb-lower",
+          "role": "原图下方的渐变色标",
+          "colors": [
+            "#FFFFFF",
+            "#EDF5F8",
+            "#E6F4F9"
+          ],
+          "usage": "这三色位于底层渐变，最终画面还叠加原仓库纹理。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "repository": "cocolayuan/Data-platform-Mobile-FansAI-New-Branding",
+    "commit": "651ddd3c64e67f1ca1d32a9acdcc87564e29d91a",
+    "demo": "app.html",
+    "mode": "Demo 默认外观",
+    "unit": "sRGB HEX",
+    "tokenNaming": "CSS 变量名为本规范提供的复用别名。selector 与 property 指向 Demo 原件。"
+  },
+  "boards": [
+    {
+      "id": "bd-ranking",
+      "page": "Customer",
+      "name": "电蓝排行",
+      "english": "BD performance",
+      "description": "黑底用于对齐人员与金额，深靛空轨显示可比较的量程。有效金额以同一种皇家蓝绘制，名次由头像角标标识。",
+      "componentId": "bd-performance",
+      "applications": [
+        "BD 签约额排名",
+        "同量纲的人员横向比较"
+      ],
+      "rule": "以本组最大签约额归一化。Leo C 的 ¥640,000 填满轨道，其余三位的 ¥0 只显示空轨。",
+      "tokens": [
+        {
+          "key": "surface",
+          "name": "画布",
+          "variable": "--bd-surface",
+          "hex": "#000000",
+          "selector": "#v-cust .cs-dark",
+          "property": "background-color",
+          "usage": "深色业绩区底层。"
+        },
+        {
+          "key": "fill",
+          "name": "数据填充",
+          "variable": "--bd-fill",
+          "hex": "#0C3CFB",
+          "selector": "#v-cust .cs-person-track i",
+          "property": "background-color",
+          "usage": "按签约金额绘制的有效条长。"
+        },
+        {
+          "key": "track",
+          "name": "空轨道",
+          "variable": "--bd-track",
+          "hex": "#24223C",
+          "selector": "#v-cust .cs-person-track",
+          "property": "background-color",
+          "usage": "保留统一量程，零值也保留整条轨道。"
+        },
+        {
+          "key": "amount",
+          "name": "金额",
+          "variable": "--bd-amount",
+          "hex": "#EBEFF4",
+          "selector": "#v-cust .cs-person-main",
+          "property": "color",
+          "usage": "签约金额与币种。"
+        },
+        {
+          "key": "name",
+          "name": "姓名",
+          "variable": "--bd-name",
+          "hex": "#9A9BA7",
+          "selector": "#v-cust .cs-person-text > span:first-child",
+          "property": "color",
+          "usage": "金额上方的人员姓名。"
+        },
+        {
+          "key": "heading",
+          "name": "栏标题",
+          "variable": "--bd-heading",
+          "hex": "#C6CBD1",
+          "selector": "#v-cust .cs-team h2",
+          "property": "color",
+          "usage": "BD performance 区块标题。"
+        }
+      ],
+      "measurements": {
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 1,
+        "scope": "#v-cust .cs-team",
+        "capture": "无损 PNG，动画停稳；坐标相对于区块截图左上角。",
+        "samples": [
+          {
+            "key": "fill",
+            "xy": [
+              283,
+              99
+            ],
+            "sRGB": [
+              12,
+              60,
+              251
+            ]
+          },
+          {
+            "key": "track",
+            "xy": [
+              283,
+              169
+            ],
+            "sRGB": [
+              36,
+              34,
+              60
+            ]
+          },
+          {
+            "key": "surface",
+            "xy": [
+              2,
+              4
+            ],
+            "sRGB": [
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "trackHeightPx": 10,
+        "trackRadiusPx": 12,
+        "widthTransitionMs": 800,
+        "timingFunction": "cubic-bezier(.2,.8,.2,1)"
+      },
+      "extension": "渠道贡献榜可沿用同色填充与统一量程。不同渠道均按各自的金额占本组最大金额的比例着色。"
+    },
+    {
+      "id": "growth-instrument",
+      "page": "Growth",
+      "name": "冷青仪表",
+      "english": "Growth instrument",
+      "description": "冷青用于页名与已点亮的刻度。转入渠道损益时，盈利改用薄荷青，亏损改用琥珀橙，共同零线给出方向。",
+      "componentId": "roi-dial",
+      "applications": [
+        "固定阈值仪表",
+        "正负损益比较"
+      ],
+      "rule": "量程固定在 0–200%，弧顶为 100% 回本线。122.06% 时，发光刻度越过弧顶，剩余量程仍然可见。",
+      "tokens": [
+        {
+          "key": "surface",
+          "name": "深色面板底层",
+          "variable": "--growth-surface",
+          "hex": "#041015",
+          "selector": ".gx-panel.gx-profit-panel",
+          "property": "background-color",
+          "usage": "取自渠道损益面板的底色；本板用其承托仪表，原仪表还包含图像与透明叠层。"
+        },
+        {
+          "key": "title",
+          "name": "页名",
+          "variable": "--growth-title",
+          "hex": "#4BEAFF",
+          "selector": "#v-ops .fh-title-text",
+          "property": "color",
+          "usage": "Growth 标题文字。"
+        },
+        {
+          "key": "tick",
+          "name": "已亮刻度",
+          "variable": "--growth-tick",
+          "hex": "#78FDFF",
+          "selector": ".gx-instrument-tick[stroke='#78FDFF']",
+          "property": "stroke",
+          "usage": "低段已通过的刻度。"
+        },
+        {
+          "key": "leading",
+          "name": "高亮刻度",
+          "variable": "--growth-leading",
+          "hex": "#E1F9FF",
+          "selector": ".gx-instrument-tick[stroke='#E1F9FF']",
+          "property": "stroke",
+          "usage": "回报弧中更明亮的过渡刻度。"
+        },
+        {
+          "key": "rest",
+          "name": "未亮刻度",
+          "variable": "--growth-rest",
+          "hex": "#384D58",
+          "selector": ".gx-instrument-tick[stroke='#384D58']",
+          "property": "stroke",
+          "usage": "读数之后的剩余量程。"
+        },
+        {
+          "key": "readout",
+          "name": "中心读数",
+          "variable": "--growth-readout",
+          "hex": "#F7FCFE",
+          "selector": ".gx-dial-value .gx-number",
+          "property": "color",
+          "usage": "仪表中央的 ROI 百分比。"
+        },
+        {
+          "key": "positive",
+          "name": "盈利",
+          "variable": "--growth-positive",
+          "hex": "#88F5DF",
+          "selector": ".gx-profit-row .gx-diverge i",
+          "property": "background-color",
+          "usage": "Organic 的正值自零线向右延伸。"
+        },
+        {
+          "key": "negative",
+          "name": "亏损",
+          "variable": "--growth-negative",
+          "hex": "#E38730",
+          "selector": ".gx-profit-row .gx-diverge i",
+          "property": "background-color",
+          "usage": "Meta 的负值自零线向左延伸。"
+        }
+      ],
+      "extension": "经营周报可并列回报仪表和渠道盈亏。分别标明百分比和金额；橙色只出现在负值条。"
+    },
+    {
+      "id": "approval-filter",
+      "page": "Decisions",
+      "name": "冰灰审批",
+      "english": "Approval filters",
+      "description": "冰灰承托整张面板，白色胶囊容纳未选类型。色相区分已选类型，深墨色将单选队列和主动作聚在一起。",
+      "componentId": "approval-filter",
+      "applications": [
+        "审批类型多选",
+        "队列单选与匹配数量"
+      ],
+      "rule": "Supplier contract 选中时使用蓝紫底和深字。Pending 范围卡沿用深底、白标签和青色数量，保留类型与范围的两层含义。",
+      "tokens": [
+        {
+          "key": "surface",
+          "name": "面板",
+          "variable": "--approval-surface",
+          "hex": "#F3F7FA",
+          "selector": ".sheet:has(.dc-filter-sheet)",
+          "property": "background-color",
+          "usage": "审批筛选面板的浅色承托面。"
+        },
+        {
+          "key": "plain",
+          "name": "未选选项 / 主操作字",
+          "variable": "--approval-plain",
+          "hex": "#FFFFFF",
+          "selector": ".dc-filter-phases button[aria-pressed='false']",
+          "property": "background-color",
+          "usage": "未选类型背景；同色也用于深色主按钮文字。"
+        },
+        {
+          "key": "selected",
+          "name": "已选合同类型",
+          "variable": "--approval-selected",
+          "hex": "#93A2FF",
+          "selector": "button[data-type='supplier_contract'][aria-pressed='true']",
+          "property": "background-color",
+          "usage": "Supplier contract 与 Invoice request 在此版共用蓝紫色。"
+        },
+        {
+          "key": "selectedInk",
+          "name": "已选类型文字",
+          "variable": "--approval-selected-ink",
+          "hex": "#152444",
+          "selector": "button[data-type='supplier_contract'][aria-pressed='true']",
+          "property": "color",
+          "usage": "浅蓝紫底上的深色标签。"
+        },
+        {
+          "key": "action",
+          "name": "队列 / 主按钮",
+          "variable": "--approval-action",
+          "hex": "#171C20",
+          "selector": ".dc-filter-sheet .cx-sheet-primary",
+          "property": "background-color",
+          "usage": "主按钮与当前队列卡的深色底。"
+        },
+        {
+          "key": "count",
+          "name": "选中队列数量",
+          "variable": "--approval-count",
+          "hex": "#82EEEF",
+          "selector": ".dc-filter-scopes button[aria-pressed='true'] strong",
+          "property": "color",
+          "usage": "突出当前队列内的真实记录数。"
+        }
+      ],
+      "extension": "扩展到新的审批多选时，为每种类型指定选中色。蓝紫搭深字可沿用于同类合同，队列总数与匹配数仍各自标注。"
+    }
+  ]
+}

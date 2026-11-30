@@ -1,0 +1,53 @@
+{
+  "name": "橘色状态与损益",
+  "swatches": {
+    "accent": {
+      "hex": "#E38730",
+      "role": "信号与负值",
+      "source": "Growth 渠道损益的负值填充"
+    },
+    "ink": {
+      "hex": "#874510",
+      "role": "白底上的状态文字与边界",
+      "source": "本规范新增",
+      "onWhiteContrast": 7.27
+    },
+    "surface": {
+      "hex": "#041015",
+      "role": "损益面板",
+      "source": "Growth 渠道损益面板",
+      "accentContrast": 7.13
+    }
+  },
+  "source": {
+    "commit": "651ddd3c64e67f1ca1d32a9acdcc87564e29d91a",
+    "selector": ".gx-profit-row .gx-diverge i",
+    "unit": "USD",
+    "scope": "渠道损益采用原 Demo 的金额和零线逻辑。筛选、导出与校验是可操作的本地规范示例。"
+  },
+  "patterns": {
+    "reminder": {
+      "name": "提醒",
+      "rule": "三角符号放在条件旁，保留当前生效的值。"
+    },
+    "failure": {
+      "name": "操作失败",
+      "rule": "失败回执说明结果，并在原处提供重试。"
+    },
+    "invalid": {
+      "name": "输入错误",
+      "rule": "错误落在具体字段，给出能通过校验的条件。"
+    },
+    "loss": {
+      "name": "业务损失",
+      "rule": "负号、方向和金额共同表达亏损，品牌标记单独放在标题旁。"
+    }
+  },
+  "lossSample": {
+    "channel": "Meta",
+    "margin": -422.15,
+    "peerMaxAbsoluteMargin": 731.1,
+    "currency": "USD",
+    "sourceName": "Growth 渠道损益"
+  }
+}

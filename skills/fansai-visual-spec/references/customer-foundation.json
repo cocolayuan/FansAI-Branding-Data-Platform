@@ -1,0 +1,2187 @@
+{
+  "source": {
+    "commit": "651ddd3c64e67f1ca1d32a9acdcc87564e29d91a",
+    "url": "https://github.com/cocolayuan/Data-platform-Mobile-FansAI-New-Branding/blob/651ddd3c64e67f1ca1d32a9acdcc87564e29d91a/app.html",
+    "unit": "CSS px · sRGB",
+    "context": "默认英文界面，Customer → Board / Customers / Projects，Board 筛选为 Period and currency。",
+    "deployed": "https://cocolayuan.github.io/Data-platform-Mobile-FansAI-New-Branding/app.html",
+    "deployedSha256": "d485ac103f98472c42b552bc06c5c6727017666b2e8cee9e38e9fc5a92684dc8"
+  },
+  "viewports": [
+    {
+      "id": "compact",
+      "width": 360,
+      "height": 800
+    },
+    {
+      "id": "base",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "id": "wide",
+      "width": 430,
+      "height": 932
+    }
+  ],
+  "frames": [
+    {
+      "id": "compact",
+      "width": 360,
+      "height": 800,
+      "phoneWidth": 360,
+      "phoneHeight": 800,
+      "innerWidth": 360,
+      "innerHeight": 800,
+      "view": 328,
+      "studio": 360
+    },
+    {
+      "id": "base",
+      "width": 390,
+      "height": 844,
+      "phoneWidth": 390,
+      "phoneHeight": 844,
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "view": 358,
+      "studio": 390
+    },
+    {
+      "id": "wide",
+      "width": 430,
+      "height": 932,
+      "phoneWidth": 430,
+      "phoneHeight": 932,
+      "innerWidth": 430,
+      "innerHeight": 932,
+      "view": 398,
+      "studio": 430
+    },
+    {
+      "id": "desktop",
+      "width": 1440,
+      "height": 900,
+      "phoneWidth": 440,
+      "phoneHeight": 852,
+      "innerWidth": 440,
+      "innerHeight": 852,
+      "view": 408,
+      "studio": 440
+    }
+  ],
+  "sections": [
+    {
+      "id": "board",
+      "title": "Board",
+      "metrics": [
+        {
+          "id": "cash-left",
+          "name": "收款区左内距",
+          "category": "spacing",
+          "selector": ".cs-cash",
+          "property": "padding-left",
+          "usage": "白底收款概要，左右内距对称。",
+          "rule": "#v-cust .cs-cash",
+          "specified": "24px",
+          "widthRules": {
+            "compact": {
+              "selector": "#v-cust .cs-cash",
+              "property": "padding-left",
+              "value": "20px",
+              "context": [
+                "(max-width: 370px)"
+              ],
+              "declaration": "padding-left"
+            },
+            "base": {
+              "selector": "#v-cust .cs-cash",
+              "property": "padding-left",
+              "value": "24px",
+              "context": [],
+              "declaration": "padding-left"
+            },
+            "wide": {
+              "selector": "#v-cust .cs-cash",
+              "property": "padding-left",
+              "value": "24px",
+              "context": [],
+              "declaration": "padding-left"
+            }
+          },
+          "values": {
+            "compact": "20px",
+            "base": "24px",
+            "wide": "24px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "padding-left"
+        },
+        {
+          "id": "cash-top",
+          "name": "收款区上内距",
+          "category": "spacing",
+          "selector": ".cs-cash",
+          "property": "padding-top",
+          "usage": "白底收款概要，左右内距对称。",
+          "rule": "#v-cust .cs-cash",
+          "specified": "28px",
+          "values": {
+            "compact": "28px",
+            "base": "28px",
+            "wide": "28px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "padding-top"
+        },
+        {
+          "id": "cash-bottom",
+          "name": "收款区下内距",
+          "category": "spacing",
+          "selector": ".cs-cash",
+          "property": "padding-bottom",
+          "usage": "白底收款概要，左右内距对称。",
+          "rule": "#v-cust .cs-cash",
+          "specified": "36px",
+          "widthRules": {
+            "compact": {
+              "selector": "#v-cust .cs-cash",
+              "property": "padding-bottom",
+              "value": "36px",
+              "context": [
+                "(max-height: 880px)"
+              ],
+              "declaration": "padding-bottom"
+            },
+            "base": {
+              "selector": "#v-cust .cs-cash",
+              "property": "padding-bottom",
+              "value": "36px",
+              "context": [
+                "(max-height: 880px)"
+              ],
+              "declaration": "padding-bottom"
+            },
+            "wide": {
+              "selector": "#v-cust .cs-cash",
+              "property": "padding-bottom",
+              "value": "38px",
+              "context": [],
+              "declaration": "padding-bottom"
+            }
+          },
+          "values": {
+            "compact": "36px",
+            "base": "36px",
+            "wide": "38px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "padding-bottom"
+        },
+        {
+          "id": "dark-radius",
+          "name": "深色区顶角",
+          "category": "radius",
+          "selector": ".cs-dark",
+          "property": "border-top-left-radius",
+          "usage": "黑底数据分区的两侧上角。",
+          "rule": "#v-cust .cs-dark",
+          "specified": "32px",
+          "values": {
+            "compact": "32px",
+            "base": "32px",
+            "wide": "32px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        },
+        {
+          "id": "dark-surface",
+          "name": "数据区黑底",
+          "category": "color",
+          "selector": ".cs-dark",
+          "property": "background-color",
+          "usage": "阶段、BD 与集中度共用黑底。",
+          "rule": "#v-cust .cs-dark",
+          "specified": "rgb(0, 0, 0)",
+          "values": {
+            "compact": "#000000",
+            "base": "#000000",
+            "wide": "#000000"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        },
+        {
+          "id": "dark-left",
+          "name": "深色区左内距",
+          "category": "spacing",
+          "selector": ".cs-dark",
+          "property": "padding-left",
+          "usage": "决定 BD 数据行的可用宽度。",
+          "rule": "#v-cust .cs-dark",
+          "specified": "0 24px calc(98px + env(safe-area-inset-bottom,0px))",
+          "widthRules": {
+            "compact": {
+              "selector": "#v-cust .cs-dark",
+              "property": "padding-left",
+              "value": "20px",
+              "context": [
+                "(max-width: 370px)"
+              ],
+              "declaration": "padding-left"
+            },
+            "base": {
+              "selector": "#v-cust .cs-dark",
+              "property": "padding-left",
+              "value": "0 24px calc(98px + env(safe-area-inset-bottom,0px))",
+              "context": [],
+              "declaration": "padding"
+            },
+            "wide": {
+              "selector": "#v-cust .cs-dark",
+              "property": "padding-left",
+              "value": "0 24px calc(98px + env(safe-area-inset-bottom,0px))",
+              "context": [],
+              "declaration": "padding"
+            }
+          },
+          "values": {
+            "compact": "20px",
+            "base": "24px",
+            "wide": "24px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "padding"
+        },
+        {
+          "id": "stage-gap",
+          "name": "阶段列间距",
+          "category": "spacing",
+          "selector": ".cs-stage-columns",
+          "property": "column-gap",
+          "usage": "四项阶段计数横向排布。",
+          "rule": "#v-cust .cs-stage-columns",
+          "specified": "clamp(7px, 2vw, 12px)",
+          "values": {
+            "compact": "7.2px",
+            "base": "7.8px",
+            "wide": "8.6px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "column-gap"
+        },
+        {
+          "id": "bd-height",
+          "name": "BD 轨道高度",
+          "category": "layout",
+          "selector": ".cs-person-track",
+          "property": "height",
+          "usage": "蓝条与空轨道等高。",
+          "rule": "#v-cust .cs-person-track",
+          "specified": "10px",
+          "values": {
+            "compact": "10px",
+            "base": "10px",
+            "wide": "10px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "height"
+        },
+        {
+          "id": "bd-radius",
+          "name": "BD 轨道圆角",
+          "category": "radius",
+          "selector": ".cs-person-track",
+          "property": "border-top-left-radius",
+          "usage": "仅用于 BD 行的横向条。",
+          "rule": "#v-cust .cs-person-track",
+          "specified": "12px",
+          "values": {
+            "compact": "12px",
+            "base": "12px",
+            "wide": "12px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        },
+        {
+          "id": "bd-track",
+          "name": "BD 空轨道",
+          "category": "color",
+          "selector": ".cs-person-track",
+          "property": "background-color",
+          "usage": "零值保留靛紫空轨。",
+          "rule": "#v-cust .cs-person-track",
+          "specified": "rgb(36, 34, 60)",
+          "values": {
+            "compact": "#24223C",
+            "base": "#24223C",
+            "wide": "#24223C"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        },
+        {
+          "id": "bd-fill",
+          "name": "BD 正值填充",
+          "category": "color",
+          "selector": ".cs-person-track i",
+          "property": "background-color",
+          "usage": "按最高签约金额归一化的实心蓝条。",
+          "rule": "#v-cust .cs-person-track i",
+          "specified": "rgb(12, 60, 251)",
+          "values": {
+            "compact": "#0C3CFB",
+            "base": "#0C3CFB",
+            "wide": "#0C3CFB"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        },
+        {
+          "id": "bd-gap",
+          "name": "BD 三列间隔",
+          "category": "spacing",
+          "selector": ".cs-person-main",
+          "property": "column-gap",
+          "usage": "头像、姓名金额与轨道三列之间。",
+          "rule": "#v-cust .cs-person-main",
+          "specified": "12px",
+          "widthRules": {
+            "compact": {
+              "selector": "#v-cust .cs-person-main",
+              "property": "column-gap",
+              "value": "9px",
+              "context": [
+                "(max-width: 370px)"
+              ],
+              "declaration": "column-gap"
+            },
+            "base": {
+              "selector": "#v-cust .cs-person-main",
+              "property": "column-gap",
+              "value": "12px",
+              "context": [],
+              "declaration": "column-gap"
+            },
+            "wide": {
+              "selector": "#v-cust .cs-person-main",
+              "property": "column-gap",
+              "value": "12px",
+              "context": [],
+              "declaration": "column-gap"
+            }
+          },
+          "values": {
+            "compact": "9px",
+            "base": "12px",
+            "wide": "12px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "column-gap"
+        },
+        {
+          "id": "bd-columns",
+          "name": "BD 三列实宽",
+          "category": "layout",
+          "selector": ".cs-person-main",
+          "property": "grid-template-columns",
+          "usage": "头像列在 ≤370px 的视口固定为 43px，其余两档固定为 49px。金额列占剩余空间，轨道列在常规宽度占 34%，窄屏占 31%。",
+          "rule": "#v-cust .cs-person-main",
+          "specified": "49px minmax(0px, 1fr) minmax(66px, 34%)",
+          "widthRules": {
+            "compact": {
+              "selector": "#v-cust .cs-person-main",
+              "property": "grid-template-columns",
+              "value": "43px minmax(0px, 1fr) 31%",
+              "context": [
+                "(max-width: 370px)"
+              ],
+              "declaration": "grid-template-columns"
+            },
+            "base": {
+              "selector": "#v-cust .cs-person-main",
+              "property": "grid-template-columns",
+              "value": "49px minmax(0px, 1fr) minmax(66px, 34%)",
+              "context": [],
+              "declaration": "grid-template-columns"
+            },
+            "wide": {
+              "selector": "#v-cust .cs-person-main",
+              "property": "grid-template-columns",
+              "value": "49px minmax(0px, 1fr) minmax(66px, 34%)",
+              "context": [],
+              "declaration": "grid-template-columns"
+            }
+          },
+          "values": {
+            "compact": "43px 159.812px 99.1875px",
+            "base": "49px 152.734px 116.266px",
+            "wide": "49px 179.125px 129.875px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "grid-template-columns"
+        },
+        {
+          "id": "bd-row-gap",
+          "name": "人员行间距",
+          "category": "spacing",
+          "selector": ".cs-team-rows",
+          "property": "row-gap",
+          "usage": "每两条业绩行之间。",
+          "rule": "#v-cust .cs-team-rows",
+          "specified": "18px",
+          "values": {
+            "compact": "18px",
+            "base": "18px",
+            "wide": "18px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "row-gap"
+        },
+        {
+          "id": "bd-amount",
+          "name": "BD 金额文字",
+          "category": "color",
+          "selector": ".cs-person-main",
+          "property": "color",
+          "usage": "姓名下方金额继承按钮文字色。",
+          "rule": "#v-cust .cs-person-main",
+          "specified": "rgb(235, 239, 244)",
+          "values": {
+            "compact": "#EBEFF4",
+            "base": "#EBEFF4",
+            "wide": "#EBEFF4"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "color"
+        },
+        {
+          "id": "tab-fill",
+          "name": "选中页签底色",
+          "category": "color",
+          "selector": "#v-cust .seg button.on",
+          "property": "background-color",
+          "usage": "Board、Customers、Projects 分段页签。",
+          "rule": "#v-cust:has(.cs-studio) .seg button.on",
+          "specified": "rgb(11, 14, 11)",
+          "values": {
+            "compact": "#0B0E0B",
+            "base": "#0B0E0B",
+            "wide": "#0B0E0B"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        },
+        {
+          "id": "tab-ink",
+          "name": "选中页签文字色",
+          "category": "color",
+          "selector": "#v-cust .seg button.on",
+          "property": "color",
+          "usage": "Board、Customers、Projects 分段页签。",
+          "rule": "#v-cust:has(.cs-studio) .seg button.on",
+          "specified": "rgb(255, 255, 255)",
+          "values": {
+            "compact": "#FFFFFF",
+            "base": "#FFFFFF",
+            "wide": "#FFFFFF"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "color"
+        },
+        {
+          "id": "tab-radius",
+          "name": "分段页签圆角",
+          "category": "radius",
+          "selector": "#v-cust .seg button.on",
+          "property": "border-top-left-radius",
+          "usage": "CSS 999px 容纳不同标签和字号，实际轮廓受高度约束。",
+          "rule": ".fansai-mobile-scope #v-cust > .seg button",
+          "specified": "999px",
+          "values": {
+            "compact": "999px",
+            "base": "999px",
+            "wide": "999px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        },
+        {
+          "id": "title-color",
+          "name": "Customer 标题文字",
+          "category": "color",
+          "selector": ".fh-title-text",
+          "property": "color",
+          "usage": "Customer 页首的英文标题。",
+          "rule": ".fansai-mobile-scope:has(#v-cust:not([hidden]) .cs-studio) .fh-primary-title, .fansai-mobile-scope:has(#v-cust:not([hidden]) .cs-studio) .fh-title-text",
+          "specified": "rgb(7, 20, 26)",
+          "values": {
+            "compact": "#07141A",
+            "base": "#07141A",
+            "wide": "#07141A"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "color"
+        },
+        {
+          "id": "title-dot",
+          "name": "Customer 标题方点",
+          "category": "color",
+          "selector": ".fh-title-dot",
+          "property": "background-color",
+          "usage": "Customer 页首亮青色方点。元素自身 7×7px、圆角 0，390px 视口下随标题整体变换后边长约 5.656px。",
+          "rule": ".fansai-mobile-scope:has(#v-cust:not([hidden]) .cs-studio) .fh-title-dot",
+          "specified": "rgb(0, 189, 213)",
+          "values": {
+            "compact": "#00BDD5",
+            "base": "#00BDD5",
+            "wide": "#00BDD5"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        },
+        {
+          "id": "title-size",
+          "name": "一级标题字号",
+          "category": "type",
+          "selector": ".fh-title-text",
+          "property": "font-size",
+          "usage": "Customer 页首标题文字本身。",
+          "rule": ".fansai-mobile-scope .fh-primary-title .fh-title-text",
+          "specified": "calc(43px * var(--fh-title-scale))",
+          "values": {
+            "compact": "29.498px",
+            "base": "34.744px",
+            "wide": "41.71px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "title-weight",
+          "name": "一级标题字重",
+          "category": "type",
+          "selector": ".fh-title-text",
+          "property": "font-weight",
+          "usage": "Customer 页首标题文字本身。",
+          "rule": ".fansai-mobile-scope .fh-primary-title .fh-title-text",
+          "specified": "700",
+          "values": {
+            "compact": "700",
+            "base": "700",
+            "wide": "700"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-weight"
+        },
+        {
+          "id": "hero-size",
+          "name": "主金额字号",
+          "category": "type",
+          "selector": ".cs-hero-value .cx-amount-value",
+          "property": "font-size",
+          "usage": "项目签约总额中的数字，币种符号单独排版。",
+          "rule": "#v-cust .cs-hero-value",
+          "specified": "clamp(38px, 11.5vw, 51px)",
+          "values": {
+            "compact": "41.4px",
+            "base": "44.85px",
+            "wide": "49.45px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "hero-weight",
+          "name": "主金额字重",
+          "category": "type",
+          "selector": ".cs-hero-value .cx-amount-value",
+          "property": "font-weight",
+          "usage": "项目签约总额中的数字，币种符号单独排版。",
+          "rule": "#v-cust .cs-studio .cx-amount",
+          "specified": "400",
+          "values": {
+            "compact": "400",
+            "base": "400",
+            "wide": "400"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-weight"
+        },
+        {
+          "id": "hero-line",
+          "name": "主金额行高",
+          "category": "type",
+          "selector": ".cs-hero-value .cx-amount-value",
+          "property": "line-height",
+          "usage": "项目签约总额中的数字，币种符号单独排版。",
+          "rule": "#v-cust .cx-amount",
+          "specified": "1.15",
+          "values": {
+            "compact": "47.61px",
+            "base": "51.5775px",
+            "wide": "56.8675px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "line-height"
+        },
+        {
+          "id": "cash-heading-size",
+          "name": "收款区标题字号",
+          "category": "type",
+          "selector": ".cs-view-heading h2",
+          "property": "font-size",
+          "usage": "Contracts & collections 标题。",
+          "rule": "#v-cust .cs-studio h2",
+          "specified": "17px",
+          "values": {
+            "compact": "17px",
+            "base": "17px",
+            "wide": "17px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "cash-heading-weight",
+          "name": "收款区标题字重",
+          "category": "type",
+          "selector": ".cs-view-heading h2",
+          "property": "font-weight",
+          "usage": "Contracts & collections 标题。",
+          "rule": "#v-cust .cs-studio h2",
+          "specified": "450",
+          "values": {
+            "compact": "450",
+            "base": "450",
+            "wide": "450"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-weight"
+        },
+        {
+          "id": "cash-note-size",
+          "name": "收款说明字号",
+          "category": "type",
+          "selector": ".cs-cash-note",
+          "property": "font-size",
+          "usage": "主金额下方已收比例说明。",
+          "rule": "#v-cust .cs-cash-note",
+          "specified": "12px",
+          "values": {
+            "compact": "12px",
+            "base": "12px",
+            "wide": "12px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "collection-height",
+          "name": "回款分段条高度",
+          "category": "layout",
+          "selector": ".cs-collection-bar",
+          "property": "height",
+          "usage": "Project 和 Finance 都绘制已收／待收，Project 以本期签约额为分母，Finance 以开票额为分母。",
+          "rule": "#v-cust .cs-collection-bar",
+          "specified": "33px",
+          "values": {
+            "compact": "33px",
+            "base": "33px",
+            "wide": "33px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "height"
+        },
+        {
+          "id": "collection-width",
+          "name": "回款分段条实宽",
+          "category": "layout",
+          "selector": ".cs-collection-bar",
+          "property": "width",
+          "usage": "占比条宽度取收款概要的内宽，随视口变化。",
+          "rule": "#v-cust .cs-collection-bar",
+          "specified": "100%",
+          "values": {
+            "compact": "320px",
+            "base": "342px",
+            "wide": "382px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "width"
+        },
+        {
+          "id": "collection-radius",
+          "name": "回款分段条圆角",
+          "category": "radius",
+          "selector": ".cs-collection-bar",
+          "property": "border-top-left-radius",
+          "usage": "回款条两侧端点。",
+          "rule": "#v-cust .cs-collection-bar",
+          "specified": "24px",
+          "values": {
+            "compact": "24px",
+            "base": "24px",
+            "wide": "24px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        },
+        {
+          "id": "collection-label-left",
+          "name": "已收标签距条左边",
+          "category": "spacing",
+          "selector": ".cs-percent-left",
+          "property": "left",
+          "usage": "已收标签相对整条轨道的左内偏移。",
+          "rule": "#v-cust .cs-percent-left",
+          "specified": "12px",
+          "values": {
+            "compact": "12px",
+            "base": "12px",
+            "wide": "12px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "left"
+        },
+        {
+          "id": "collection-rest-left",
+          "name": "待收标签距条左边",
+          "category": "spacing",
+          "selector": ".cs-percent-rest",
+          "property": "left",
+          "usage": "Project 的待收文字从分界点向右偏 12px，边界由 clamp 约束。Finance 示例的待收份额为 0.43%，条内仅显示已收文字，待收说明位于条外。",
+          "rule": "#v-cust .cs-percent-rest",
+          "specified": "clamp(58px,calc(var(--share) + 12px),calc(100% - 52px))",
+          "values": {
+            "compact": "212px",
+            "base": "225.75px",
+            "wide": "250.75px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "left"
+        },
+        {
+          "id": "collection-gradient",
+          "name": "已收与待收分段色",
+          "category": "color",
+          "selector": ".cs-collection-bar",
+          "property": "background-image",
+          "usage": "原始快照中，青色已收区到 62.5%，浅青待收区占其余宽度。",
+          "rule": "#v-cust .cs-percent-track",
+          "specified": "linear-gradient(to right,#1aafd1 0 var(--share),#c7f2fa var(--share) 100%)",
+          "values": {
+            "compact": "linear-gradient(to right, #1AAFD1 0px, #1AAFD1 62.5%, #C7F2FA 62.5%, #C7F2FA 100%)",
+            "base": "linear-gradient(to right, #1AAFD1 0px, #1AAFD1 62.5%, #C7F2FA 62.5%, #C7F2FA 100%)",
+            "wide": "linear-gradient(to right, #1AAFD1 0px, #1AAFD1 62.5%, #C7F2FA 62.5%, #C7F2FA 100%)"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background"
+        },
+        {
+          "id": "person-name-size",
+          "name": "人员姓名字号",
+          "category": "type",
+          "selector": ".cs-person-text>span:first-child",
+          "property": "font-size",
+          "usage": "BD 排名行的姓名。",
+          "rule": "#v-cust .cs-person-text > span:first-child",
+          "specified": "12px",
+          "widthRules": {
+            "compact": {
+              "selector": "#v-cust .cs-person-text > span:first-child",
+              "property": "font-size",
+              "value": "11px",
+              "context": [
+                "(max-width: 370px)"
+              ],
+              "declaration": "font-size"
+            },
+            "base": {
+              "selector": "#v-cust .cs-person-text > span:first-child",
+              "property": "font-size",
+              "value": "12px",
+              "context": [],
+              "declaration": "font-size"
+            },
+            "wide": {
+              "selector": "#v-cust .cs-person-text > span:first-child",
+              "property": "font-size",
+              "value": "12px",
+              "context": [],
+              "declaration": "font-size"
+            }
+          },
+          "values": {
+            "compact": "11px",
+            "base": "12px",
+            "wide": "12px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "bd-title-size",
+          "name": "BD 标题字号",
+          "category": "type",
+          "selector": ".cs-team h2",
+          "property": "font-size",
+          "usage": "BD performance 区块标题。",
+          "rule": "#v-cust .cs-team h2",
+          "specified": "16px",
+          "values": {
+            "compact": "16px",
+            "base": "16px",
+            "wide": "16px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "bd-title-weight",
+          "name": "BD 标题字重",
+          "category": "type",
+          "selector": ".cs-team h2",
+          "property": "font-weight",
+          "usage": "BD performance 区块标题。",
+          "rule": "#v-cust .cs-studio h2",
+          "specified": "450",
+          "values": {
+            "compact": "450",
+            "base": "450",
+            "wide": "450"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-weight"
+        },
+        {
+          "id": "bd-width",
+          "name": "BD 分区可用宽度",
+          "category": "layout",
+          "selector": ".cs-team",
+          "property": "width",
+          "usage": "在黑色容器左右内距以内。",
+          "rule": "浏览器自动布局",
+          "specified": "auto",
+          "values": {
+            "compact": "320px",
+            "base": "342px",
+            "wide": "382px"
+          },
+          "behavior": "随视口变化"
+        }
+      ]
+    },
+    {
+      "id": "customers",
+      "title": "Customers",
+      "metrics": [
+        {
+          "id": "directory-surface",
+          "name": "名录内容底色",
+          "category": "color",
+          "selector": ".cr-dark",
+          "property": "background-color",
+          "usage": "深色名录内容区。",
+          "rule": "#v-cust .cr-dark",
+          "specified": "rgb(11, 12, 15)",
+          "values": {
+            "compact": "#0B0C0F",
+            "base": "#0B0C0F",
+            "wide": "#0B0C0F"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        },
+        {
+          "id": "directory-ink",
+          "name": "列表基础文字",
+          "category": "color",
+          "selector": ".cr-dark",
+          "property": "color",
+          "usage": "深色名录内容区。",
+          "rule": "#v-cust .cr-dark",
+          "specified": "rgb(244, 245, 246)",
+          "values": {
+            "compact": "#F4F5F6",
+            "base": "#F4F5F6",
+            "wide": "#F4F5F6"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "color"
+        },
+        {
+          "id": "directory-left",
+          "name": "名录左内距",
+          "category": "spacing",
+          "selector": ".cr-dark",
+          "property": "padding-left",
+          "usage": "左右对称，首个搜索控件位于内边界。",
+          "rule": "#v-cust .cr-dark",
+          "specified": "clamp(18px, 5.2vw, 28px)",
+          "values": {
+            "compact": "18.72px",
+            "base": "20.28px",
+            "wide": "22.36px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "padding-left"
+        },
+        {
+          "id": "directory-top",
+          "name": "名录上内距",
+          "category": "spacing",
+          "selector": ".cr-dark",
+          "property": "padding-top",
+          "usage": "左右对称，首个搜索控件位于内边界。",
+          "rule": "#v-cust .cr-dark",
+          "specified": "24px",
+          "values": {
+            "compact": "24px",
+            "base": "24px",
+            "wide": "24px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "padding-top"
+        },
+        {
+          "id": "directory-radius",
+          "name": "名录顶角",
+          "category": "radius",
+          "selector": ".cr-dark",
+          "property": "border-top-left-radius",
+          "usage": "深色内容区两侧上角。",
+          "rule": "#v-cust .cr-dark",
+          "specified": "29px",
+          "values": {
+            "compact": "29px",
+            "base": "29px",
+            "wide": "29px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        },
+        {
+          "id": "search-left",
+          "name": "搜索框水平内距",
+          "category": "spacing",
+          "selector": ".cr-search",
+          "property": "padding-left",
+          "usage": "名录的单行搜索。",
+          "rule": "#v-cust .cr-search",
+          "specified": "16px",
+          "values": {
+            "compact": "16px",
+            "base": "16px",
+            "wide": "16px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "padding-left"
+        },
+        {
+          "id": "search-gap",
+          "name": "图标与输入间隔",
+          "category": "spacing",
+          "selector": ".cr-search",
+          "property": "column-gap",
+          "usage": "名录的单行搜索。",
+          "rule": "#v-cust .cr-search",
+          "specified": "11px",
+          "values": {
+            "compact": "11px",
+            "base": "11px",
+            "wide": "11px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "column-gap"
+        },
+        {
+          "id": "search-radius",
+          "name": "搜索框圆角",
+          "category": "radius",
+          "selector": ".cr-search",
+          "property": "border-top-left-radius",
+          "usage": "单行搜索容器。",
+          "rule": "#v-cust .cr-search",
+          "specified": "24px",
+          "values": {
+            "compact": "24px",
+            "base": "24px",
+            "wide": "24px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        },
+        {
+          "id": "search-height",
+          "name": "搜索框高度",
+          "category": "layout",
+          "selector": ".cr-search",
+          "property": "height",
+          "usage": "搜索框占满名录内边界之间的宽度。",
+          "rule": "#v-cust .cr-search",
+          "specified": "44px",
+          "values": {
+            "compact": "44px",
+            "base": "44px",
+            "wide": "44px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "height"
+        },
+        {
+          "id": "search-width",
+          "name": "搜索框可用宽度",
+          "category": "layout",
+          "selector": ".cr-search",
+          "property": "width",
+          "usage": "搜索框占满名录内边界之间的宽度。",
+          "rule": "浏览器自动布局",
+          "specified": "auto",
+          "values": {
+            "compact": "322.562px",
+            "base": "349.469px",
+            "wide": "385.281px"
+          },
+          "behavior": "随视口变化"
+        },
+        {
+          "id": "search-surface",
+          "name": "搜索框底色",
+          "category": "color",
+          "selector": ".cr-search",
+          "property": "background-color",
+          "usage": "在名录深底上形成搜索输入面。",
+          "rule": "#v-cust .cr-search",
+          "specified": "rgb(34, 37, 42)",
+          "values": {
+            "compact": "#22252A",
+            "base": "#22252A",
+            "wide": "#22252A"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        },
+        {
+          "id": "client-gap",
+          "name": "客户行列间距",
+          "category": "spacing",
+          "selector": ".cr-client",
+          "property": "column-gap",
+          "usage": "头像、名称和状态位于同一行，行内上下对称。",
+          "rule": "#v-cust .cr-client",
+          "specified": "14px",
+          "values": {
+            "compact": "14px",
+            "base": "14px",
+            "wide": "14px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "column-gap"
+        },
+        {
+          "id": "client-top",
+          "name": "客户行垂直内距",
+          "category": "spacing",
+          "selector": ".cr-client",
+          "property": "padding-top",
+          "usage": "头像、名称和状态位于同一行，行内上下对称。",
+          "rule": "#v-cust .cr-client",
+          "specified": "17px",
+          "values": {
+            "compact": "17px",
+            "base": "17px",
+            "wide": "17px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "padding-top"
+        },
+        {
+          "id": "avatar-radius",
+          "name": "客户头像圆角",
+          "category": "radius",
+          "selector": ".cr-client img",
+          "property": "border-top-left-radius",
+          "usage": "方形品牌图块。",
+          "rule": "#v-cust .cr-client img",
+          "specified": "13px",
+          "values": {
+            "compact": "13px",
+            "base": "13px",
+            "wide": "13px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        },
+        {
+          "id": "avatar-size",
+          "name": "客户头像宽度",
+          "category": "layout",
+          "selector": ".cr-client img",
+          "property": "width",
+          "usage": "方形头像的宽高相同。",
+          "rule": "#v-cust .cr-client img",
+          "specified": "52px",
+          "values": {
+            "compact": "52px",
+            "base": "52px",
+            "wide": "52px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "width"
+        },
+        {
+          "id": "hero-size",
+          "name": "名录主数字字号",
+          "category": "type",
+          "selector": ".cr-metric-0 strong",
+          "property": "font-size",
+          "usage": "页首 Customers 总量。",
+          "rule": "#v-cust .cr-metric-0 strong",
+          "specified": "clamp(66px, 18vw, 84px)",
+          "values": {
+            "compact": "66px",
+            "base": "70.2px",
+            "wide": "77.4px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "hero-weight",
+          "name": "名录主数字字重",
+          "category": "type",
+          "selector": ".cr-metric-0 strong",
+          "property": "font-weight",
+          "usage": "页首 Customers 总量。",
+          "rule": "#v-cust .cr-metric strong",
+          "specified": "520",
+          "values": {
+            "compact": "520",
+            "base": "520",
+            "wide": "520"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-weight"
+        },
+        {
+          "id": "hero-ink",
+          "name": "名录主数字颜色",
+          "category": "color",
+          "selector": ".cr-metric-0 strong",
+          "property": "color",
+          "usage": "浅色摘要区的大数字。",
+          "rule": "#v-cust .cr-metric",
+          "specified": "rgb(16, 25, 30)",
+          "values": {
+            "compact": "#10191E",
+            "base": "#10191E",
+            "wide": "#10191E"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "color"
+        },
+        {
+          "id": "client-name-size",
+          "name": "客户名称字号",
+          "category": "type",
+          "selector": ".cr-name b",
+          "property": "font-size",
+          "usage": "客户行主信息。",
+          "rule": "#v-cust .cr-name b, #v-cust .cr-project-text b",
+          "specified": "16px",
+          "values": {
+            "compact": "16px",
+            "base": "16px",
+            "wide": "16px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "client-name-weight",
+          "name": "客户名称字重",
+          "category": "type",
+          "selector": ".cr-name b",
+          "property": "font-weight",
+          "usage": "客户行主信息。",
+          "rule": "#v-cust .cr-name b, #v-cust .cr-project-text b",
+          "specified": "500",
+          "values": {
+            "compact": "500",
+            "base": "500",
+            "wide": "500"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-weight"
+        },
+        {
+          "id": "client-meta-size",
+          "name": "负责人字号",
+          "category": "type",
+          "selector": ".cr-name small",
+          "property": "font-size",
+          "usage": "客户名下方的 BD 标签。",
+          "rule": "#v-cust .cr-name small, #v-cust .cr-project-text small",
+          "specified": "11px",
+          "values": {
+            "compact": "11px",
+            "base": "11px",
+            "wide": "11px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "chip-selected",
+          "name": "当前阶段筛选底色",
+          "category": "color",
+          "selector": ".cr-chips button[aria-pressed=\"true\"]",
+          "property": "background-color",
+          "usage": "客户名录 All 状态。",
+          "rule": "#v-cust .cr-chips button[aria-pressed=\"true\"]",
+          "specified": "rgb(156, 233, 238)",
+          "values": {
+            "compact": "#9CE9EE",
+            "base": "#9CE9EE",
+            "wide": "#9CE9EE"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "metrics": [
+        {
+          "id": "directory-surface",
+          "name": "项目目录底色",
+          "category": "color",
+          "selector": ".cr-dark",
+          "property": "background-color",
+          "usage": "项目目录与客户目录共用深色内层。",
+          "rule": "#v-cust .cr-dark",
+          "specified": "rgb(11, 12, 15)",
+          "values": {
+            "compact": "#0B0C0F",
+            "base": "#0B0C0F",
+            "wide": "#0B0C0F"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        },
+        {
+          "id": "directory-left",
+          "name": "项目目录左内距",
+          "category": "spacing",
+          "selector": ".cr-dark",
+          "property": "padding-left",
+          "usage": "决定项目条目的实际宽度。",
+          "rule": "#v-cust .cr-dark",
+          "specified": "clamp(18px, 5.2vw, 28px)",
+          "values": {
+            "compact": "18.72px",
+            "base": "20.28px",
+            "wide": "22.36px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "padding-left"
+        },
+        {
+          "id": "directory-radius",
+          "name": "项目目录顶角",
+          "category": "radius",
+          "selector": ".cr-dark",
+          "property": "border-top-left-radius",
+          "usage": "目录深色区顶角。",
+          "rule": "#v-cust .cr-dark",
+          "specified": "29px",
+          "values": {
+            "compact": "29px",
+            "base": "29px",
+            "wide": "29px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        },
+        {
+          "id": "cover-radius",
+          "name": "项目封面圆角",
+          "category": "radius",
+          "selector": ".cr-project img",
+          "property": "border-top-left-radius",
+          "usage": "只用于项目封面图四角。",
+          "rule": "#v-cust .cr-project img",
+          "specified": "15px",
+          "values": {
+            "compact": "15px",
+            "base": "15px",
+            "wide": "15px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        },
+        {
+          "id": "cover-ratio",
+          "name": "项目封面宽高比",
+          "category": "layout",
+          "selector": ".cr-project img",
+          "property": "aspect-ratio",
+          "usage": "同一宽高比内裁切图片，宽度跟随列表。",
+          "rule": "#v-cust .cr-project img",
+          "specified": "2.15 / 1",
+          "values": {
+            "compact": "2.15 / 1",
+            "base": "2.15 / 1",
+            "wide": "2.15 / 1"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "aspect-ratio"
+        },
+        {
+          "id": "cover-width",
+          "name": "项目封面实宽",
+          "category": "layout",
+          "selector": ".cr-project img",
+          "property": "width",
+          "usage": "同一宽高比内裁切图片，宽度跟随列表。",
+          "rule": "#v-cust .cr-project img",
+          "specified": "100%",
+          "values": {
+            "compact": "322.562px",
+            "base": "349.469px",
+            "wide": "385.281px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "width"
+        },
+        {
+          "id": "cover-height",
+          "name": "项目封面实高",
+          "category": "layout",
+          "selector": ".cr-project img",
+          "property": "height",
+          "usage": "同一宽高比内裁切图片，宽度跟随列表。",
+          "rule": "#v-cust .cr-project img",
+          "specified": "auto",
+          "values": {
+            "compact": "150.016px",
+            "base": "162.531px",
+            "wide": "179.188px"
+          },
+          "behavior": "随视口变化",
+          "declarationName": "height"
+        },
+        {
+          "id": "project-text-top",
+          "name": "项目标题距封面底边",
+          "category": "spacing",
+          "selector": ".cr-project-text",
+          "property": "padding-top",
+          "usage": "图片紧接文字容器，容器顶部的 13px 内距构成图片底边至标题行框上边的全部距离。",
+          "rule": "#v-cust .cr-project-text",
+          "specified": "13px",
+          "values": {
+            "compact": "13px",
+            "base": "13px",
+            "wide": "13px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "padding-top",
+          "geometry": {
+            "method": "getBoundingClientRect() 边界差，单位为 CSS px",
+            "from": ".cr-project img / bottom",
+            "to": ".cr-project-text b / top",
+            "values": {
+              "compact": "13px",
+              "base": "13px",
+              "wide": "13px"
+            }
+          }
+        },
+        {
+          "id": "project-text-left",
+          "name": "项目文字水平内距",
+          "category": "spacing",
+          "selector": ".cr-project-text",
+          "property": "padding-left",
+          "usage": "项目文字容器的左右内距均为 2px，标题相对封面边缘内缩。",
+          "rule": "#v-cust .cr-project-text",
+          "specified": "2px",
+          "values": {
+            "compact": "2px",
+            "base": "2px",
+            "wide": "2px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "padding-left"
+        },
+        {
+          "id": "project-gap",
+          "name": "项目条目的 row-gap 声明（实际图文区块间隔 0px）",
+          "category": "spacing",
+          "selector": ".cr-project",
+          "property": "row-gap",
+          "usage": "项目按钮采用 display: block。图片底边与文字容器顶边重合，三种视口的实测间隔均为 0px。",
+          "rule": "#v-cust .cr-project",
+          "specified": "8px",
+          "values": {
+            "compact": "8px",
+            "base": "8px",
+            "wide": "8px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "row-gap",
+          "geometry": {
+            "layout": "block",
+            "method": "getBoundingClientRect() 边界差，单位为 CSS px",
+            "from": ".cr-project img / bottom",
+            "to": ".cr-project-text / top",
+            "values": {
+              "compact": "0px",
+              "base": "0px",
+              "wide": "0px"
+            }
+          }
+        },
+        {
+          "id": "project-bottom",
+          "name": "条目下内距",
+          "category": "spacing",
+          "selector": ".cr-project",
+          "property": "padding-bottom",
+          "usage": "项目条目垂直排列。",
+          "rule": "#v-cust .cr-project",
+          "specified": "23px",
+          "values": {
+            "compact": "23px",
+            "base": "23px",
+            "wide": "23px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "padding-bottom"
+        },
+        {
+          "id": "project-margin",
+          "name": "条目下外距",
+          "category": "spacing",
+          "selector": ".cr-project",
+          "property": "margin-bottom",
+          "usage": "项目条目垂直排列。",
+          "rule": "#v-cust .cr-project",
+          "specified": "27px",
+          "values": {
+            "compact": "27px",
+            "base": "27px",
+            "wide": "27px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "margin-bottom"
+        },
+        {
+          "id": "project-name-size",
+          "name": "项目名称字号",
+          "category": "type",
+          "selector": ".cr-project-text b",
+          "property": "font-size",
+          "usage": "封面下方的项目标题。",
+          "rule": "#v-cust .cr-project-text b",
+          "specified": "19px",
+          "values": {
+            "compact": "19px",
+            "base": "19px",
+            "wide": "19px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "project-name-weight",
+          "name": "项目名称字重",
+          "category": "type",
+          "selector": ".cr-project-text b",
+          "property": "font-weight",
+          "usage": "封面下方的项目标题。",
+          "rule": "#v-cust .cr-name b, #v-cust .cr-project-text b",
+          "specified": "500",
+          "values": {
+            "compact": "500",
+            "base": "500",
+            "wide": "500"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-weight"
+        },
+        {
+          "id": "project-name-ink",
+          "name": "项目名称颜色",
+          "category": "color",
+          "selector": ".cr-project-text b",
+          "property": "color",
+          "usage": "项目名称实测文字色。",
+          "rule": "#v-cust .cr-project",
+          "specified": "white",
+          "values": {
+            "compact": "#FFFFFF",
+            "base": "#FFFFFF",
+            "wide": "#FFFFFF"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "color"
+        },
+        {
+          "id": "list-heading-size",
+          "name": "List 分区标题字号",
+          "category": "type",
+          "selector": ".cr-heading h2",
+          "property": "font-size",
+          "usage": "All projects 分区标题。",
+          "rule": "#v-cust .cs-studio h2",
+          "specified": "17px",
+          "values": {
+            "compact": "17px",
+            "base": "17px",
+            "wide": "17px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "list-heading-weight",
+          "name": "List 分区标题字重",
+          "category": "type",
+          "selector": ".cr-heading h2",
+          "property": "font-weight",
+          "usage": "All projects 分区标题。",
+          "rule": "#v-cust .cs-studio h2",
+          "specified": "450",
+          "values": {
+            "compact": "450",
+            "base": "450",
+            "wide": "450"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-weight"
+        },
+        {
+          "id": "count-size",
+          "name": "展示条数字号",
+          "category": "type",
+          "selector": ".cr-shown",
+          "property": "font-size",
+          "usage": "Showing 10 / 25 等结果说明。",
+          "rule": "#v-cust .cr-shown",
+          "specified": "11px",
+          "values": {
+            "compact": "11px",
+            "base": "11px",
+            "wide": "11px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "chip-selected",
+          "name": "当前项目阶段底色",
+          "category": "color",
+          "selector": ".cr-stages button[aria-pressed=\"true\"]",
+          "property": "background-color",
+          "usage": "项目阶段 All stages 初始选中态。",
+          "rule": "#v-cust .cr-stages button[aria-pressed=\"true\"]",
+          "specified": "rgb(52, 59, 65)",
+          "values": {
+            "compact": "#343B41",
+            "base": "#343B41",
+            "wide": "#343B41"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        },
+        {
+          "id": "chip-ink",
+          "name": "当前项目阶段文字",
+          "category": "color",
+          "selector": ".cr-stages button[aria-pressed=\"true\"]",
+          "property": "color",
+          "usage": "项目阶段 All stages 初始选中态。",
+          "rule": "#v-cust .cr-stages button[aria-pressed=\"true\"]",
+          "specified": "rgb(242, 246, 247)",
+          "values": {
+            "compact": "#F2F6F7",
+            "base": "#F2F6F7",
+            "wide": "#F2F6F7"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "color"
+        },
+        {
+          "id": "chip-radius",
+          "name": "项目阶段按钮圆角",
+          "category": "radius",
+          "selector": ".cr-stages button[aria-pressed=\"true\"]",
+          "property": "border-top-left-radius",
+          "usage": "项目阶段操作按钮。",
+          "rule": "#v-cust .cr-stages button",
+          "specified": "999px",
+          "values": {
+            "compact": "999px",
+            "base": "999px",
+            "wide": "999px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        }
+      ]
+    },
+    {
+      "id": "sheet",
+      "title": "筛选弹窗",
+      "metrics": [
+        {
+          "id": "sheet-surface",
+          "name": "面板背景渐变",
+          "category": "color",
+          "selector": ".sheet.on",
+          "property": "background-image",
+          "usage": "Customer 的周期与币种面板。",
+          "rule": ".fansai-mobile-scope .sheet:has(.cx-sheet)",
+          "specified": "linear-gradient(145deg, rgb(248, 251, 253), rgb(237, 243, 246))",
+          "values": {
+            "compact": "linear-gradient(145deg, #F8FBFD, #EDF3F6)",
+            "base": "linear-gradient(145deg, #F8FBFD, #EDF3F6)",
+            "wide": "linear-gradient(145deg, #F8FBFD, #EDF3F6)"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-image"
+        },
+        {
+          "id": "sheet-radius",
+          "name": "筛选面板顶角",
+          "category": "radius",
+          "selector": ".sheet.on",
+          "property": "border-top-left-radius",
+          "usage": "底部抽屉两侧上角。",
+          "rule": ".fansai-mobile-scope .sheet:has(.cx-sheet)",
+          "specified": "28px",
+          "values": {
+            "compact": "28px",
+            "base": "28px",
+            "wide": "28px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        },
+        {
+          "id": "header-left",
+          "name": "面板标题左内距",
+          "category": "spacing",
+          "selector": ".cx-sheet-header",
+          "property": "padding-left",
+          "usage": "标题与取消按钮所在头部。",
+          "rule": ".fansai-mobile-scope .cx-sheet-header",
+          "specified": "20px",
+          "values": {
+            "compact": "20px",
+            "base": "20px",
+            "wide": "20px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "padding-left"
+        },
+        {
+          "id": "header-top",
+          "name": "面板标题上内距",
+          "category": "spacing",
+          "selector": ".cx-sheet-header",
+          "property": "padding-top",
+          "usage": "标题与取消按钮所在头部。",
+          "rule": ".fansai-mobile-scope .cx-sheet-header",
+          "specified": "24px",
+          "values": {
+            "compact": "24px",
+            "base": "24px",
+            "wide": "24px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "padding-top"
+        },
+        {
+          "id": "title-size",
+          "name": "面板标题字号",
+          "category": "type",
+          "selector": ".cx-sheet-header h2",
+          "property": "font-size",
+          "usage": "Period and currency 标题。",
+          "rule": ".fansai-mobile-scope .cx-sheet-header h2",
+          "specified": "21px",
+          "values": {
+            "compact": "21px",
+            "base": "21px",
+            "wide": "21px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "title-weight",
+          "name": "面板标题字重",
+          "category": "type",
+          "selector": ".cx-sheet-header h2",
+          "property": "font-weight",
+          "usage": "Period and currency 标题。",
+          "rule": ".fansai-mobile-scope .cx-sheet-header h2",
+          "specified": "700",
+          "values": {
+            "compact": "700",
+            "base": "700",
+            "wide": "700"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-weight"
+        },
+        {
+          "id": "body-left",
+          "name": "面板内容左右内距",
+          "category": "spacing",
+          "selector": ".cx-sheet-body",
+          "property": "padding-left",
+          "usage": "周期与币种表单的内容边界。",
+          "rule": ".fansai-mobile-scope .cx-sheet-body",
+          "specified": "20px",
+          "values": {
+            "compact": "20px",
+            "base": "20px",
+            "wide": "20px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "padding-left"
+        },
+        {
+          "id": "body-bottom",
+          "name": "表单下内距",
+          "category": "spacing",
+          "selector": ".cx-sheet-body",
+          "property": "padding-bottom",
+          "usage": "周期与币种表单的内容边界。",
+          "rule": ".fansai-mobile-scope .cx-sheet-body",
+          "specified": "24px",
+          "values": {
+            "compact": "24px",
+            "base": "24px",
+            "wide": "24px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "padding-bottom"
+        },
+        {
+          "id": "body-width",
+          "name": "面板内容容器宽度",
+          "category": "layout",
+          "selector": ".cx-sheet-body",
+          "property": "width",
+          "usage": "含左右内距的盒子宽度。",
+          "rule": "浏览器自动布局",
+          "specified": "auto",
+          "values": {
+            "compact": "360px",
+            "base": "390px",
+            "wide": "430px"
+          },
+          "behavior": "随视口变化"
+        },
+        {
+          "id": "period-gap",
+          "name": "周期间距",
+          "category": "spacing",
+          "selector": ".cx-filter-periods",
+          "property": "column-gap",
+          "usage": "周期选项所在横向网格。",
+          "rule": ".fansai-mobile-scope .cx-filter-periods",
+          "specified": "8px",
+          "values": {
+            "compact": "8px",
+            "base": "8px",
+            "wide": "8px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "column-gap"
+        },
+        {
+          "id": "period-radius",
+          "name": "已选周期圆角",
+          "category": "radius",
+          "selector": ".cx-filter-periods button[aria-pressed=\"true\"]",
+          "property": "border-top-left-radius",
+          "usage": "当前周期的选中态。",
+          "rule": ".fansai-mobile-scope .cx-filter-periods button, .fansai-mobile-scope .cx-filter-currencies button",
+          "specified": "13px",
+          "values": {
+            "compact": "13px",
+            "base": "13px",
+            "wide": "13px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        },
+        {
+          "id": "period-minimum",
+          "name": "周期最小高度",
+          "category": "layout",
+          "selector": ".cx-filter-periods button[aria-pressed=\"true\"]",
+          "property": "min-height",
+          "usage": "英文内容可换行，实际高度受同排最高选项约束。",
+          "rule": ".fansai-mobile-scope .cx-sheet button",
+          "specified": "44px",
+          "values": {
+            "compact": "44px",
+            "base": "44px",
+            "wide": "44px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "min-height"
+        },
+        {
+          "id": "period-height",
+          "name": "周期按钮实际高度",
+          "category": "layout",
+          "selector": ".cx-filter-periods button[aria-pressed=\"true\"]",
+          "property": "height",
+          "usage": "英文内容可换行，实际高度受同排最高选项约束。",
+          "rule": "浏览器自动布局",
+          "specified": "auto",
+          "values": {
+            "compact": "52.375px",
+            "base": "52.375px",
+            "wide": "44px"
+          },
+          "behavior": "随视口变化"
+        },
+        {
+          "id": "period-fill",
+          "name": "已选周期底色",
+          "category": "color",
+          "selector": ".cx-filter-periods button[aria-pressed=\"true\"]",
+          "property": "background-color",
+          "usage": "当前周期使用浅蓝底与深色字。",
+          "rule": ".fansai-mobile-scope .cx-filter-form button[aria-pressed=\"true\"]",
+          "specified": "rgb(211, 239, 253)",
+          "values": {
+            "compact": "#D3EFFD",
+            "base": "#D3EFFD",
+            "wide": "#D3EFFD"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        },
+        {
+          "id": "period-ink",
+          "name": "已选周期文字",
+          "category": "color",
+          "selector": ".cx-filter-periods button[aria-pressed=\"true\"]",
+          "property": "color",
+          "usage": "当前周期使用浅蓝底与深色字。",
+          "rule": ".fansai-mobile-scope .cx-filter-form button[aria-pressed=\"true\"]",
+          "specified": "rgb(20, 87, 119)",
+          "values": {
+            "compact": "#145777",
+            "base": "#145777",
+            "wide": "#145777"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "color"
+        },
+        {
+          "id": "unselected-fill",
+          "name": "未选周期底色",
+          "category": "color",
+          "selector": ".cx-filter-periods button[aria-pressed=\"false\"]",
+          "property": "background-color",
+          "usage": "同组未选按钮。",
+          "rule": ".fansai-mobile-scope .cx-filter-periods button, .fansai-mobile-scope .cx-filter-currencies button",
+          "specified": "rgb(255, 255, 255)",
+          "values": {
+            "compact": "#FFFFFF",
+            "base": "#FFFFFF",
+            "wide": "#FFFFFF"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        },
+        {
+          "id": "unselected-ink",
+          "name": "未选周期文字",
+          "category": "color",
+          "selector": ".cx-filter-periods button[aria-pressed=\"false\"]",
+          "property": "color",
+          "usage": "同组未选按钮。",
+          "rule": ".fansai-mobile-scope .cx-filter-periods button, .fansai-mobile-scope .cx-filter-currencies button",
+          "specified": "rgb(98, 120, 134)",
+          "values": {
+            "compact": "#627886",
+            "base": "#627886",
+            "wide": "#627886"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "color"
+        },
+        {
+          "id": "period-size",
+          "name": "周期按钮字号",
+          "category": "type",
+          "selector": ".cx-filter-periods button",
+          "property": "font-size",
+          "usage": "周期标签的文字。",
+          "rule": ".fansai-mobile-scope .cx-filter-periods button, .fansai-mobile-scope .cx-filter-currencies button",
+          "specified": "13px",
+          "values": {
+            "compact": "13px",
+            "base": "13px",
+            "wide": "13px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-size"
+        },
+        {
+          "id": "period-weight",
+          "name": "已选周期按钮字重",
+          "category": "type",
+          "selector": ".cx-filter-periods button",
+          "property": "font-weight",
+          "usage": "选中周期使用 650 字重，同组未选按钮为 500。",
+          "rule": ".fansai-mobile-scope .cx-filter-form button[aria-pressed=\"true\"]",
+          "specified": "650",
+          "values": {
+            "compact": "650",
+            "base": "650",
+            "wide": "650"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-weight"
+        },
+        {
+          "id": "footer-left",
+          "name": "操作区水平内距",
+          "category": "spacing",
+          "selector": ".cx-sheet-footer",
+          "property": "padding-left",
+          "usage": "Reset 与 Apply filters 并排。",
+          "rule": ".fansai-mobile-scope .cx-sheet-footer",
+          "specified": "16px 20px calc(20px + env(safe-area-inset-bottom,0px))",
+          "values": {
+            "compact": "20px",
+            "base": "20px",
+            "wide": "20px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "padding"
+        },
+        {
+          "id": "footer-gap",
+          "name": "底部按钮间隔",
+          "category": "spacing",
+          "selector": ".cx-sheet-footer",
+          "property": "column-gap",
+          "usage": "Reset 与 Apply filters 并排。",
+          "rule": ".fansai-mobile-scope .cx-sheet-footer",
+          "specified": "16px",
+          "values": {
+            "compact": "16px",
+            "base": "16px",
+            "wide": "16px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "column-gap"
+        },
+        {
+          "id": "primary-height",
+          "name": "主按钮高度",
+          "category": "layout",
+          "selector": ".cx-sheet-primary",
+          "property": "height",
+          "usage": "Apply filters 的常规高度。",
+          "rule": "浏览器自动布局",
+          "specified": "auto",
+          "values": {
+            "compact": "48px",
+            "base": "48px",
+            "wide": "48px"
+          },
+          "behavior": "三档实测一致"
+        },
+        {
+          "id": "primary-radius",
+          "name": "主按钮圆角",
+          "category": "radius",
+          "selector": ".cx-sheet-primary",
+          "property": "border-top-left-radius",
+          "usage": "面板底部的主操作。",
+          "rule": ".fansai-mobile-scope .cx-sheet-primary",
+          "specified": "16px",
+          "values": {
+            "compact": "16px",
+            "base": "16px",
+            "wide": "16px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "border-top-left-radius"
+        },
+        {
+          "id": "primary-fill",
+          "name": "主操作底色",
+          "category": "color",
+          "selector": ".cx-sheet-primary",
+          "property": "background-color",
+          "usage": "深底、亮青文字。",
+          "rule": ".fansai-mobile-scope .cx-sheet-primary",
+          "specified": "rgb(20, 36, 29)",
+          "values": {
+            "compact": "#14241D",
+            "base": "#14241D",
+            "wide": "#14241D"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "background-color"
+        },
+        {
+          "id": "primary-ink",
+          "name": "主操作文字色",
+          "category": "color",
+          "selector": ".cx-sheet-primary",
+          "property": "color",
+          "usage": "深底、亮青文字。",
+          "rule": ".fansai-mobile-scope .cx-sheet-primary",
+          "specified": "rgb(148, 255, 251)",
+          "values": {
+            "compact": "#94FFFB",
+            "base": "#94FFFB",
+            "wide": "#94FFFB"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "color"
+        },
+        {
+          "id": "section-size",
+          "name": "表单分组标题字号",
+          "category": "type",
+          "selector": ".cx-filter-section h3",
+          "property": "font-size",
+          "usage": "Period 和 Currency 的分组标题。",
+          "rule": ".fansai-mobile-scope .cx-filter-section h3",
+          "specified": "12px",
+          "values": {
+            "compact": "12px",
+            "base": "12px",
+            "wide": "12px"
+          },
+          "behavior": "三档实测一致",
+          "declarationName": "font-size"
+        }
+      ]
+    }
+  ],
+  "measurements": "从原版 index.html 打开 Customer，等字体与真实数据加载后，读取实际构件的 computed style、边界和命中 CSS。使用 CSS px；不把浏览器截图缩放系数算进设计尺寸。",
+  "scopeNotes": [
+    "宽度按 360、390、430px 手机全文档实测；另以 1440×900 桌面单独核对外壳。桌面 .phone 宽 440px、高 852px；≤680px 时外壳宽度等于视口。",
+    "390px 手机中 #v-cust 的公共内容视图宽 358px，.cs-studio 又铺满至 390px。Board、名录分别在这一层内设自己的内容边距。",
+    "筛选数据来自 Board 的 Period and currency 面板。Projects 的入口为 Currency，只展示币种。"
+  ],
+  "sharedRules": [
+    {
+      "title": "两个名录共用深色内容容器",
+      "pairs": [
+        "customers/directory-surface",
+        "projects/directory-surface",
+        "customers/directory-radius",
+        "projects/directory-radius",
+        "customers/directory-left",
+        "projects/directory-left"
+      ],
+      "rule": "#v-cust .cr-dark",
+      "note": "底色 #0B0C0F、上角 29px、水平内距 clamp(18px,5.2vw,28px)。"
+    },
+    {
+      "title": "面板的 20px 横向边界",
+      "pairs": [
+        "sheet/header-left",
+        "sheet/body-left",
+        "sheet/footer-left"
+      ],
+      "rule": ".cx-sheet-header / .cx-sheet-body / .cx-sheet-footer",
+      "note": "标题、条件区、底部按钮的左右边缘对齐，三档均为 20px。"
+    },
+    {
+      "title": "Board 的 24px 横向边界",
+      "pairs": [
+        "board/cash-left",
+        "board/dark-left"
+      ],
+      "rule": "#v-cust .cs-cash / #v-cust .cs-dark",
+      "note": "收款区与下方黑色数据区在 390／430px 均为 24px，在 ≤370px 窄屏均改为 20px。"
+    },
+    {
+      "title": "多处共用分区标题字重",
+      "pairs": [
+        "board/cash-heading-weight",
+        "board/bd-title-weight",
+        "projects/list-heading-weight"
+      ],
+      "rule": "#v-cust .cs-studio h2",
+      "note": "字重 450；收款标题与项目清单标题 17px，BD 标题局部覆盖为 16px。"
+    }
+  ],
+  "exceptions": [
+    {
+      "title": "顶角按容器区分",
+      "pairs": [
+        "board/dark-radius",
+        "customers/directory-radius",
+        "projects/directory-radius",
+        "sheet/sheet-radius"
+      ],
+      "note": "Board 黑区 32px；两个名录 29px；筛选抽屉 28px。"
+    },
+    {
+      "title": "组件内的圆角",
+      "pairs": [
+        "board/bd-radius",
+        "customers/avatar-radius",
+        "customers/search-radius",
+        "projects/cover-radius",
+        "sheet/period-radius",
+        "sheet/primary-radius"
+      ],
+      "note": "BD 空轨 12px；客户头像与周期按钮都为 13px，但各取自独立规则；项目封面 15px；主按钮 16px；搜索框 24px。"
+    },
+    {
+      "title": "客户与项目的选中阶段",
+      "pairs": [
+        "customers/chip-selected",
+        "projects/chip-selected",
+        "sheet/period-fill"
+      ],
+      "note": "客户名录使用 #9CE9EE，项目名录 All stages 使用 #343B41，面板所选周期使用 #D3EFFD。"
+    },
+    {
+      "title": "高度下限与实际高度",
+      "pairs": [
+        "sheet/period-minimum",
+        "sheet/period-height",
+        "sheet/primary-height",
+        "customers/search-height"
+      ],
+      "note": "检索输入高 44px，周期按钮最小高 44px；英文排版在 360／390px 会增高到约 52.38px，430px 时为 44px。Apply filters 高 48px。"
+    },
+    {
+      "title": "项目图文的可见距离",
+      "pairs": [
+        "projects/project-gap",
+        "projects/project-text-top"
+      ],
+      "note": "项目按钮采用普通块布局。封面下沿与文字容器上沿相接，三种视口内的标题行框都从封面下方 13px 开始。"
+    }
+  ]
+}
