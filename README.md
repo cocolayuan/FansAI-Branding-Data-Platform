@@ -1,10 +1,28 @@
-# FansAI Branding Data
+# FansAI-Branding-Data-Platform
+
+**[在线预览设计规范 V3](https://cocolayuan.github.io/FansAI-Branding-V1/design-v3/)** · [基础样式](https://cocolayuan.github.io/FansAI-Branding-V1/design-v3/#foundations) · [设计规范V3 分支](https://github.com/cocolayuan/FansAI-Branding-V1/tree/%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83V3) · [SkillV3 分支](https://github.com/cocolayuan/FansAI-Branding-V1/tree/SkillV3/skills/fansai-visual-spec)
+
+这份移动端视觉规范整理了 Growth、Customer、Decisions、Workbench 的布局、配色、图标与交互。在线预览包含 16 个可操作的 React 示例，可切换筛选条件、查看图表明细和体验审批流程。页面使用演示数据。
+
+## 使用 Skill V3
+
+从 [SkillV3 分支](https://github.com/cocolayuan/FansAI-Branding-V1/tree/SkillV3/skills/fansai-visual-spec) 复制整个 `skills/fansai-visual-spec` 目录到本机 `~/.codex/skills/`。目录内含组件选型表、业务设计单、可复用的 React 源码与素材。例如：
+
+> 用 $fansai-visual-spec 设计达人结算页。财务要按月查看已结与待结金额，并能发起复核。
+
+## 设计规范截图
+
+### 使用指南首页
+
+[![使用指南完整首页，包含四个业务页的设计入口](design-v3/screenshots/home-full.png)](design-v3/screenshots/home-full.png)
+
+### 基础样式
+
+[![基础样式，从页首到 Sky 主色盘及电蓝排行、冷青仪表、冰灰审批三组示例](design-v3/screenshots/foundations-sky.png)](design-v3/screenshots/foundations-sky.png)
+
+## 移动端 Demo 与 V2 文档
 
 [移动端预览](https://cocolayuan.github.io/FansAI-Branding-V1/mobile/) · [Chart 展示](https://cocolayuan.github.io/FansAI-Branding-V1/) · [设计规范 V2](docs/design-system-v2.md) · [Skill V2](skills/fansai-branding-data-v2/SKILL.md) · [下载当前版本](https://github.com/cocolayuan/FansAI-Branding-V1/archive/refs/heads/main.zip)
-
-FansAI 的移动端数据体验与品牌组件：黑色画布、薄荷与冰蓝、清晰读数、克制的有色玻璃及直接交互。当前确认版包括 Growth、Customer、Decisions、Workbench；所有业务数据均为 Demo。
-
-项目显示名称为 **FansAI Branding Data**，仓库地址保持不变。**V2 是设计规范与 skill 的版本号**，独立于应用包和历史 release 版本。
 
 ## 设计与图表
 
@@ -24,7 +42,7 @@ FansAI 的移动端数据体验与品牌组件：黑色画布、薄荷与冰蓝�
 
 详细语义、倍率、分母、颜色、交互与已拒绝方案见 [Chart 规范](skills/fansai-branding-data-v2/references/charts.md)。
 
-## 使用 Skill V2
+## 历史版本 · Skill V2
 
 将 [`skills/fansai-branding-data-v2`](skills/fansai-branding-data-v2) 文件夹安装到你的 Codex skills 目录，再使用：
 

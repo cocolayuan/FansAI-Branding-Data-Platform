@@ -1,0 +1,4 @@
+interface:
+  display_name: "FansAI 移动业务设计规范"
+  short_description: "把新增业务映射到 FansAI 的页面组合、React 组件、数据口径与视觉规范"
+  default_prompt: "用 $fansai-visual-spec 为这个新增业务选择页面结构与 React 组件，核对数据口径、配色和边界状态。"

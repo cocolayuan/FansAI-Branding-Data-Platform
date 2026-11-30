@@ -1,0 +1,122 @@
+{
+  "name": "Sky 主色盘",
+  "intro": "Sky 主色取自 Customer 回款条的已收段。浅蓝用于增长指标，橘色标出需要关注的状态。",
+  "primary": {
+    "name": "FansAI 主色",
+    "hex": "#1AAFD1",
+    "ink": "#07141A",
+    "variable": "--fansai-sky",
+    "source": "Customer 回款占比条的已收段",
+    "version": "651ddd3c64e67f1ca1d32a9acdcc87564e29d91a",
+    "scope": "色值取自原 Demo；将它用于 Sky 主色面和单处品牌标记，是本版规范的用法。",
+    "sourceSelectors": [
+      "#v-cust .cs-collection-bar"
+    ],
+    "inkContrast": 7.2,
+    "whiteContrast": 2.59
+  },
+  "companions": [
+    {
+      "key": "metric",
+      "label": "指标蓝",
+      "hex": "#72CDFF",
+      "source": "Growth 安装量与注册量的数字",
+      "sourceSelectors": [
+        "#v-ops .gx-metric-card[data-metric=\"dl\"] .gx-metric-value",
+        "#v-ops .gx-metric-card[data-metric=\"reg\"] .gx-metric-value"
+      ],
+      "scope": "Growth 深色卡片上的安装量、注册量。"
+    },
+    {
+      "key": "readout",
+      "label": "ROI 主数",
+      "hex": "#FFFFFF",
+      "source": "本版仪表示意的中心读数",
+      "scope": "本版使用纯白。固定版本 Demo 的中心数字是 #F7FCFE。"
+    },
+    {
+      "key": "signal",
+      "label": "状态橘",
+      "hex": "#E38730",
+      "source": "Growth 的负向渠道损益条",
+      "sourceSelectors": [
+        ".gx-profit-row .gx-diverge i"
+      ],
+      "scope": "Demo 的负值条使用此橘色；提醒、失败和字段错误是本版延展。",
+      "tint": {
+        "label": "浅橘",
+        "hex": "#FFDB90",
+        "source": "本版状态橘拼色的下方窄条"
+      }
+    }
+  ],
+  "applications": [
+    {
+      "id": "bd-ranking",
+      "anchor": "榜单页眉",
+      "rule": "Sky 只在标题左侧标记一次。签约额以电蓝实条表示，零值保留空轨。",
+      "swatches": [
+        [
+          "surface",
+          "黑底"
+        ],
+        [
+          "track",
+          "空轨"
+        ],
+        [
+          "fill",
+          "金额"
+        ]
+      ]
+    },
+    {
+      "id": "growth-instrument",
+      "anchor": "白色读数",
+      "rule": "中心数字用纯白。冷青刻度显示进度，余量用蓝灰。",
+      "swatches": [
+        [
+          "surface",
+          "面板"
+        ],
+        [
+          "rest",
+          "余量"
+        ],
+        [
+          "tick",
+          "已亮"
+        ]
+      ],
+      "pointer": "#8CD8FA"
+    },
+    {
+      "id": "approval-filter",
+      "anchor": "抽屉识别条",
+      "rule": "Sky 标记抽屉顶部。蓝紫表示已选合同，深色底承托白色按钮文字。",
+      "swatches": [
+        [
+          "surface",
+          "承托"
+        ],
+        [
+          "selected",
+          "已选"
+        ],
+        [
+          "action",
+          "操作"
+        ]
+      ]
+    }
+  ],
+  "rules": [
+    "一屏选一个 Sky 主色位置。重复的导航入口用字重和留白分层。",
+    "Sky 大色面配 #07141A 深字，对比度约 7.2∶1。深底指标可用 #72CDFF，仪表主数用白字。",
+    "橘色用于有明确含义的信号。提醒给出待办事项，失败和字段错误给出下一步，亏损标明负号与金额。"
+  ],
+  "comparison": {
+    "before": "每个入口都叠加渐变和光晕，标题与三项导航同样抢眼。",
+    "after": "Sky 只标一次标题。入口用行距分组，箭头提示可以进入。"
+  }
+}

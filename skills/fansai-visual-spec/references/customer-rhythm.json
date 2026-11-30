@@ -1,0 +1,158 @@
+{
+  "unit": "CSS px",
+  "spacing": [
+    {
+      "value": 4,
+      "use": "角标与辅助文字"
+    },
+    {
+      "value": 8,
+      "use": "阶段列、周期选项"
+    },
+    {
+      "value": 12,
+      "use": "图文间距、轨道文字"
+    },
+    {
+      "value": 16,
+      "use": "客户行、操作组"
+    },
+    {
+      "value": 20,
+      "use": "名录及筛选内距"
+    },
+    {
+      "value": 24,
+      "use": "概要左右、分区内距"
+    },
+    {
+      "value": 32,
+      "use": "概要与下一区块"
+    }
+  ],
+  "spaceRoles": {
+    "summaryTop": 24,
+    "summaryBottom": 32,
+    "directoryTop": 24,
+    "stageGap": 8,
+    "periodGap": 8,
+    "periodPadding": 8,
+    "searchInset": 16,
+    "searchGap": 12,
+    "clientGap": 12,
+    "clientVertical": 16,
+    "trackInset": 12,
+    "projectTitleTop": 12,
+    "projectTitleSide": 0,
+    "sheetInset": 20
+  },
+  "corners": [
+    {
+      "key": "12",
+      "value": 12,
+      "name": "小控件",
+      "use": "客户头像、周期选项",
+      "shape": "box"
+    },
+    {
+      "key": "16",
+      "value": 16,
+      "name": "封面与主操作",
+      "use": "项目封面、提交按钮",
+      "shape": "box"
+    },
+    {
+      "key": "28",
+      "value": 28,
+      "name": "分区与浮层",
+      "use": "名录深区、筛选抽屉",
+      "shape": "top"
+    },
+    {
+      "key": "32",
+      "value": 32,
+      "name": "主看板",
+      "use": "Board 黑色分区",
+      "shape": "top"
+    },
+    {
+      "key": "full",
+      "value": 9999,
+      "name": "胶囊",
+      "use": "搜索、比例条、数据轨道",
+      "shape": "pill"
+    }
+  ],
+  "radiusRoles": {
+    "board": "32",
+    "directory": "28",
+    "sheet": "28",
+    "avatar": "12",
+    "option": "12",
+    "cover": "16",
+    "action": "16",
+    "search": "full",
+    "track": "full"
+  },
+  "sizes": {
+    "ratioHeight": 32
+  },
+  "frameRules": [
+    {
+      "width": 360,
+      "board": 20,
+      "directory": 16,
+      "tab": 16
+    },
+    {
+      "width": 390,
+      "board": 24,
+      "directory": 20,
+      "tab": 16
+    },
+    {
+      "width": 430,
+      "board": 24,
+      "directory": 24,
+      "tab": 16
+    }
+  ],
+  "zeroUse": "图文贴边或两段直接相接时使用 0。1px 分隔线按描边设置。",
+  "migration": [
+    {
+      "section": "customers",
+      "metric": "directory-radius",
+      "role": "directory",
+      "label": "名录顶角",
+      "token": "radius"
+    },
+    {
+      "section": "projects",
+      "metric": "cover-radius",
+      "role": "cover",
+      "label": "项目封面",
+      "token": "radius"
+    },
+    {
+      "section": "customers",
+      "metric": "avatar-radius",
+      "role": "avatar",
+      "label": "客户头像",
+      "token": "radius"
+    },
+    {
+      "section": "board",
+      "metric": "stage-gap",
+      "role": "stageGap",
+      "label": "阶段列距",
+      "token": "spacing"
+    },
+    {
+      "section": "projects",
+      "metric": "project-text-top",
+      "role": "projectTitleTop",
+      "label": "封面至标题",
+      "token": "spacing"
+    }
+  ]
+}
