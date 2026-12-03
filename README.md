@@ -4,6 +4,10 @@
 
 这份移动端视觉规范整理了 Growth、Customer、Decisions、Workbench 的布局、配色、图标与交互。在线预览包含 16 个可操作的 React 示例，可切换筛选条件、查看图表明细和体验审批流程。页面使用演示数据。
 
+## V3.1 · 字体与 17 Pro 适配
+
+V3.1 汇总本轮 iPhone 17 Pro 字体适配，确立英文与数字使用 Satoshi、中文使用 PingFang SC 的规范：页面标题采用 37 px / Black，分区标题采用 17 px / Bold，正文、指标与辅助说明按信息层级分配字号；**Satoshi Black 字间距统一为 0 px，不使用 −1 px**。保留小卡片和图表说明的必要字号例外，并通过文字框伸展、右侧金额对齐、长标签换行改善可读性。底部 Tab 沿用 402 × 84 px，标签为 11 px，选中 Black、未选中 Medium。完整规则、四页适配摘要与落地范围见 [V3.1 字体优化规范](docs/typography-v3.1.md)。
+
 ## 使用 Skill V3
 
 从 Skill V3 分支复制整个 `skills/fansai-visual-spec` 目录到本机 `~/.codex/skills/`。目录内含组件选型表、业务设计单、React 源码与素材。
