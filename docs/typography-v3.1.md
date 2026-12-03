@@ -97,6 +97,6 @@ Black 用于页面主标题、选中的底部 Tab，以及需要突出显示的�
 | Workbench 优化稿 | [638:290](https://www.figma.com/design/5eV9HU93QC0oYubyKtNSMB?node-id=638-290) |
 | 底部导航尺寸参照 | [608:8370](https://www.figma.com/design/5eV9HU93QC0oYubyKtNSMB?node-id=608-8370) |
 
-本次仓库发布为 **V3.1 字体规范文档与 README 更新**，不代表在线 React 示例或 SkillV3 分支已经同步完成整站字体迁移。Figma 本次核对了四个优化稿的 Satoshi Black 文本：28 个图层中，仅 Decisions 主标题仍为 −1 px，已修正为 0 px，其余已为 0。
+本次已同步更新 **main、SkillV3 分支与本机 fansai-visual-spec Skill**。Skill 入口会引导读取 [Before → After 字号映射与执行规则](../skills/fansai-visual-spec/references/typography-v3.1.md)，包含字体替换、角色字号、Black 0 px 字距、Apple 层级参照、文字框与行高适配、窄区域例外及验收流程。旧版实测素材保留，作为 Before 证据。
 
-规范与当前画布快照需要区分：复核时 Growth 仍有部分 Geist、Inter、Noto Sans SC，以及使用苹方的英文段落；Workbench 存在后续加入的 Beau Rivage 装饰标题。本次按最新要求仅修正 Black 字间距，没有批量覆盖这些差异。未来落实整页 V3.1 时，应逐段核对字体与整数属性，并在 402 px 宽度下检查裁切、换行、右对齐和底部标签间距。
+在线 React 示例代码和既有 Figma 稿不会因为更新 Skill 自动迁移。此前已检查四页共 28 个 Satoshi Black 图层，并将 Decisions 标题的 −1 px 字距修正为 0；其他字体的整页迁移需按 Skill 逐段执行并验证。本版参考 Apple HIG 的阅读层级，未将 Apple「设置」某个版本的所有控件字号宣称为实测值。
